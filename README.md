@@ -1,4 +1,4 @@
-# README - Praktikum KB Pertemuan 7  
+# Praktikum KB Pertemuan 7  
 ## Implementasi Jaringan Syaraf Tiruan (JST) Menggunakan TensorFlow dan Keras pada Dataset Iris
 
 Project ini merupakan implementasi **Jaringan Syaraf Tiruan (JST)** menggunakan library TensorFlow dan Keras untuk melakukan klasifikasi spesies bunga Iris berdasarkan karakteristik morfologinya.
